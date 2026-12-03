@@ -1,2 +1,2 @@
 # axun
-Axun is a high-performance AI kernel and runtime designed to be the foundation for intelligent systems.
+A lightweight, model-agnostic AI runtime that lets developers build, run, and deploy multimodal AI agents anywhere from local devices to the cloud.
