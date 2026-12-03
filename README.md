@@ -1,12 +1,10 @@
 # Axumite
-=========
 
 Axumite is a lightweight, universal, model-agnostic AI runtime designed to build, run, and deploy multimodal AI agents anywhere. It provides a consistent execution environment for AI agents across local devices, servers, edge environments, and cloud infrastructure.
 
 Axumite connects different AI models, tools, memory systems, and modalities through a unified runtime, allowing developers to build once and run anywhere without being locked into a particular AI provider or infrastructure.
 
 ## Quick Start
------------
 
 * Get started: Read the Getting Started guide.
 * Install Axumite: Set up the runtime on your environment.
@@ -17,7 +15,6 @@ Axumite connects different AI models, tools, memory systems, and modalities thro
 * Join the community: Contribute, discuss, and collaborate.
 
 ## Core Documentation
----------------------
 
 All developers should become familiar with:
 
@@ -33,7 +30,6 @@ All developers should become familiar with:
 * Plugins: Extending runtime capabilities.
 
 ## Who Are You?
-==============
 
 Find your role below:
 
@@ -49,10 +45,8 @@ Find your role below:
 * AI Coding Assistant: Helping developers build and maintain Axumite.
 
 ## For Specific Users
-=====================
 
 ### AI Agent Developer
-----------------------
 
 Build and execute AI agents using a unified runtime:
 
@@ -66,7 +60,6 @@ Build and execute AI agents using a unified runtime:
 * Cloud Deployment: Deploy agents remotely.
 
 ### AI Infrastructure Engineer
--------------------------------
 
 Understand and extend the runtime architecture:
 
@@ -80,7 +73,6 @@ Understand and extend the runtime architecture:
 * Performance: Startup time, memory usage, and optimization.
 
 ### AI Researcher
------------------
 
 Explore agent execution and multimodal intelligence:
 
@@ -92,7 +84,6 @@ Explore agent execution and multimodal intelligence:
 * Evaluation: Measuring agent performance and reliability.
 
 ### Model Provider
-------------------
 
 Integrate AI models into Axumite:
 
@@ -104,7 +95,6 @@ Integrate AI models into Axumite:
 * Compatibility: Maintaining consistent model behavior.
 
 ### Tool Developer
-------------------
 
 Extend agent capabilities through reusable tools:
 
@@ -117,7 +107,6 @@ Extend agent capabilities through reusable tools:
 * Permissions: Controlling tool access and execution.
 
 ### Cloud Engineer
-------------------
 
 Deploy, manage, and scale AI agents:
 
@@ -130,7 +119,6 @@ Deploy, manage, and scale AI agents:
 * Cost Optimization: Managing model and infrastructure costs.
 
 ### Edge Developer
-------------------
 
 Run lightweight AI agents in constrained environments:
 
@@ -142,7 +130,6 @@ Run lightweight AI agents in constrained environments:
 * Hardware Compatibility: Supporting different architectures.
 
 ### Security Engineer
----------------------
 
 Secure agent execution and infrastructure:
 
@@ -154,7 +141,6 @@ Secure agent execution and infrastructure:
 * Auditing: Tracking agent actions and execution history.
 
 ### Open Source Contributor
----------------------------
 
 Help build and improve the Axumite ecosystem:
 
@@ -167,7 +153,6 @@ Help build and improve the Axumite ecosystem:
 * Pull Requests: Submitting improvements.
 
 ## Core Philosophy
-==================
 
 Axumite is built around five principles:
 
@@ -178,7 +163,6 @@ Axumite is built around five principles:
 * Extensible: Allow developers to add models, tools, and capabilities through plugins.
 
 ## The Vision
-============
 
 Make AI agents as easy to run as applications.
 
